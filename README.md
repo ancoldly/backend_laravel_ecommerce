@@ -35,7 +35,7 @@ php artisan serve
 
 The API is served at `http://localhost:8000/api` and Swagger UI at `http://localhost:8000/api/documentation`.
 
-New accounts are customers. To create an admin, set the user's `role` column to `admin` in the database.
+New accounts have the `user` role. To create an admin, set the user's `role` column to `admin` in the database.
 
 ## Endpoints
 
